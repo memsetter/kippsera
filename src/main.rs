@@ -1,3 +1,5 @@
+mod old;
+
 use rouille::Response;
 use serde::{Deserialize, Serialize};
 use std::{
@@ -12,9 +14,13 @@ use kipp::{Kipp, SelectInput, UpdateInput};
 
 const TAG_PREFIX: char = '@';
 
-
 fn main() {
+    /* Use `cargo run --features new` to run new version */
+    #[cfg(feature = "new")]
     run();
+
+    #[cfg(not(feature = "new"))]
+    old::run();
 }
 
 fn run() -> ! {
