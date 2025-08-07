@@ -54,3 +54,13 @@ input[type="text"] {
   outline: none;
   font-family: monospace;
 }
+
+ul {
+  list-style-type: none;
+  padding-left: 0; /* Optional: removes indentation */
+}
+
+li {
+  list-style-type: none;
+  padding-left: 10px; /* Optional: removes indentation */
+}
